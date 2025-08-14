@@ -1,0 +1,56 @@
+* {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+  margin: 2em;
+  text-shadow: 2px 2px 10px;
+}
+
+.carousel {
+  box-shadow: 2px 2px 20px;
+  width: 50%;
+  position: relative;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.carousel-image {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.carousel img {
+  width: 100%;
+  flex-shrink: 0;
+}
+button {
+  opacity: 0.5;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 12px;
+  cursor: pointer;
+  background-color: black;
+  color: white;
+  border-radius: 20%;
+}
+button:hover {
+    opacity: 1;
+}
+
+.before {
+  left: 1%;
+}
+.next {
+  right: 1%;
+}
